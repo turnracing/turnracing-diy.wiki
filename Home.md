@@ -5,8 +5,13 @@
 Here you will find a wealth of information, resources and links for everything about DIY steering wheels.
 
 ***
+### New to DIY?
+[The Basics](https://github.com/spookeo/turnracing-diy/wiki/TheBasics)
+
+***
 ### Database
 
+[Wheels](https://github.com/spookeo/turnracing-diy/wiki/Wheels)
 [Buttons](https://github.com/spookeo/turnracing-diy/wiki/Buttons)
 [Rotaries](https://github.com/spookeo/turnracing-diy/wiki/Rotaries)
 
