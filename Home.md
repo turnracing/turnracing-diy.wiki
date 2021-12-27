@@ -2,4 +2,7 @@
 
 # Welcome to the Turn Racing DIY Wiki!
 
-[Discord](https://github.com/spookeo/turnracing-diy/wiki/Discord)
+
+***
+### Community
+[Our Discord](https://github.com/spookeo/turnracing-diy/wiki/Discord)
