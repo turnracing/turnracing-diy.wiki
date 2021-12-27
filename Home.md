@@ -2,7 +2,7 @@
 
 # Welcome to the Turn Racing DIY Wiki!
 
-Within this Wiki, you will find a wealth of information, resources and links for everything about DIY steering wheels.
+Here you will find a wealth of information, resources and links for everything about DIY steering wheels.
 
 ***
 ### Database
