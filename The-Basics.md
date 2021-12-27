@@ -1,4 +1,4 @@
-_Disclaimer: All of the information provided in this guide is designed to help you create your DIY Sim Racing Wheel, it is down to you to decide what you do when creating it! _
+_Disclaimer: All of the information provided in this guide is designed to help you create your DIY Sim Racing Wheel, it is down to you to decide what you do when creating it!_
 
 Wheels come in different shapes and sizes, where possible you should design them as accurately as you can.  There are various resources where you can find out this information (Google is your friend).  
 
