@@ -2,8 +2,7 @@
 
 # Welcome to the Turn Racing DIY Wiki!
 
-[Start Here](https://github.com/spookeo/turnracing-diy/wiki/Start)
-
+Within this Wiki, you will find a wealth of information, resources and links for everything about DIY steering wheels.
 
 ***
 ### Database
