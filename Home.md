@@ -11,9 +11,9 @@ Here you will find a wealth of information, resources and links for everything a
 ***
 ### Database
 
-[Wheels](https://github.com/spookeo/turnracing-diy/wiki/Wheels)
-[Buttons](https://github.com/spookeo/turnracing-diy/wiki/Buttons)
-[Rotaries](https://github.com/spookeo/turnracing-diy/wiki/Rotaries)
+* [Wheels](https://github.com/spookeo/turnracing-diy/wiki/Wheels)
+* [Buttons](https://github.com/spookeo/turnracing-diy/wiki/Buttons)
+* [Rotaries](https://github.com/spookeo/turnracing-diy/wiki/Rotaries)
 
 ***
 ### Community
