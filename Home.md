@@ -14,9 +14,9 @@ Here you will find a wealth of information, resources and links for everything a
 * [Buttons](Buttons)
 * [Rotaries](Rotaries)
 * [Displays](Displays)
+* [LEDs](Leds)
 * [Wheels](Wheels)
 * [Button Plates](Button%20Plates)
-
 
 ***
 ### Community
