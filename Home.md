@@ -6,15 +6,17 @@
 Here you will find a wealth of information, resources and links for everything about DIY steering wheels.
 
 ### New to DIY?
-[The Basics](The%20Basics)
-[Soldering](Soldering)
+* [The Basics](The%20Basics)
+* [Soldering](Soldering)
 
 ***
 ### Database
-* [Wheels](Wheels)
-* [Button Plates](Button%20Plates)
 * [Buttons](Buttons)
 * [Rotaries](Rotaries)
+* [Displays](Displays)
+* [Wheels](Wheels)
+* [Button Plates](Button%20Plates)
+
 
 ***
 ### Community
