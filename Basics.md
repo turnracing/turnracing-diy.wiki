@@ -5,3 +5,5 @@ Wheels come in different shapes and sizes, where possible you should design them
 If you can’t find your specific wheel and want to get it as close as possible, find a reference photo and scale it by finding something you know the rough size of (A Button, Knob, Screen, or even by a Hand holding it).
 
 Remember to factor in the weight of what you’re building, and how your wheelbase will cope with it!
+
+![wheel-size-chart](Wiki%20Images/wheel-size-chart.jpg)
