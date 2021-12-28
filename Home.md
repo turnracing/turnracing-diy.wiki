@@ -5,7 +5,7 @@
 Here you will find a wealth of information, resources and links for everything about DIY steering wheels.
 
 ### New to DIY?
-[The Basics](Basics)
+[The Basics](The%20Basics)
 
 ***
 ### Database
