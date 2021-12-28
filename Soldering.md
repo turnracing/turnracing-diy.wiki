@@ -2,4 +2,4 @@ First of all, you must learn how to solder! The most common issue with making DI
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=QKbJxytERvg
 " target="_blank"><img src="http://img.youtube.com/vi/QKbJxytERvg/0.jpg" 
-alt="Collin's Lab: Soldering" width="640" height="360" border="10" /></a>
+alt="Collin's Lab: Soldering" width="1280" height="720" border="10" /></a>
