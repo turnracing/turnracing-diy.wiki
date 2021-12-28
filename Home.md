@@ -7,6 +7,7 @@ Here you will find a wealth of information, resources and links for everything a
 
 ### New to DIY?
 [The Basics](The%20Basics)
+[Soldering](Soldering)
 
 ***
 ### Database
