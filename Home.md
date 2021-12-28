@@ -1,4 +1,4 @@
-![turn-wiki-logo](https://github.com/spookeo/turnracing-diy/blob/bab86f48184633ce131ad8cce686c9c2da385107/Wiki%20Images/turn-wiki-light.png#gh-dark-mode-only)
+![turn-wiki-logo-dark](https://github.com/spookeo/turnracing-diy/blob/main/Wiki%20Images/turn-wiki-dark.png#gh-dark-mode-only)![turn-wiki-logo-light](https://github.com/spookeo/turnracing-diy/blob/main/Wiki%20Images/turn-wiki-light.png#gh-dark-mode-only#gh-light-mode-only)
 
 # Welcome to the Turn Racing DIY Wiki!
 
