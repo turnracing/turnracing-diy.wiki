@@ -6,7 +6,7 @@
 Here you will find a wealth of information, resources and links for everything about DIY steering wheels.
 
 ### New to DIY?
-* [Dimensions](Dimensions)
+* [Wheel Dimensions](Wheel%20Dimensions)
 * [Soldering](Soldering)
 
 ***
