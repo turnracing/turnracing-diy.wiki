@@ -8,13 +8,14 @@ Here you will find a wealth of information, resources and links for everything a
 [The Basics](https://github.com/spookeo/turnracing-diy/wiki/Basics)
 
 ***
-### Database
+<details>
+  <summary>Database</summary>
 * [Wheels](https://github.com/spookeo/turnracing-diy/wiki/Wheels)
 * [Button Plates](https://github.com/spookeo/turnracing-diy/wiki/Button%20Plates)
 
 * [Buttons](https://github.com/spookeo/turnracing-diy/wiki/Buttons)
 * [Rotaries](https://github.com/spookeo/turnracing-diy/wiki/Rotaries)
-
+</details>
 ***
 ### Community
 [Our Discord](https://github.com/spookeo/turnracing-diy/wiki/Discord)
