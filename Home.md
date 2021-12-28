@@ -1,5 +1,5 @@
-![turn-wiki-logo-dark](/main/Wiki%20Images/turn-wiki-dark.png#gh-dark-mode-only)
-![turn-wiki-logo-light](/main/Wiki%20Images/turn-wiki-light.png#gh-light-mode-only)
+![turn-wiki-logo-dark](/Wiki%20Images/turn-wiki-dark.png#gh-dark-mode-only)
+![turn-wiki-logo-light](/Wiki%20Images/turn-wiki-light.png#gh-light-mode-only)
 
 # Welcome to the Turn Racing DIY Wiki!
 
