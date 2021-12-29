@@ -9,6 +9,7 @@ Here you will find a wealth of information, resources and links for everything a
 * [Soldering](Soldering)
 * [Wheel Dimensions](Wheel%20Dimensions)
 * [Wheel Plate Materials](Wheel%20Plate%20Materials)
+* [Fabrication Services](Fabrication%20Services)
 
 ***
 ### Database
