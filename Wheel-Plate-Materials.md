@@ -20,7 +20,7 @@ Aluminium | 2-3mm | ★★★★★ | $$$
 Steel | 2-3mm | ★★★★★ | $$
 Acrylic | 3mm | ★★★ | $
 
-### Shifter Paddles
+### Shifter Paddle
 **Material** | **Thickness** | **Strength** | **Cost**
 --- | --- | --- | ---
 Carbon Fiber | 3mm | ★★★★ | $$$
