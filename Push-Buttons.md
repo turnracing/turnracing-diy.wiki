@@ -1,4 +1,4 @@
-Here are some push button recommendations,
+Here are some push button recommendations, the part numbers are for Black color. Use the datasheet to find other colors.
 
 ### Push Button List
 Manufacturer | Name | Part Number | Operating Force | Mounting Hole Size |  Link | Datasheet
