@@ -1,5 +1,6 @@
 Here are some display recommendations,
 
+### Display List
 Manufacturer | Name | Part Number | Touchscreen | Resolution | Framerate | Power Consumption | Connection Method | Link
 --- | --- | --- | --- | --- | --- | --- | --- | ---
 Nextion | 3.2" |  |  |  |  |  | TTL (Serial) | 
