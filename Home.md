@@ -7,7 +7,7 @@ Here you will find a wealth of information, resources and links for everything a
 
 _Disclaimer: All of the information provided in this wiki was designed to help you create your DIY Sim Racing Wheel, it is down to you to decide what you do when creating it and we take no responsibility if things don't fit or work, please read the datasheet to confirm the part number is what you require!_
 
-_We advise you middle mouse click links so that they open in a new tab!_
+**We advise you middle mouse click links so that they open in a new tab!**
 
 ### New to DIY?
 * [Soldering](Soldering)
