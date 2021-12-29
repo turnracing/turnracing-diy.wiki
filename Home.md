@@ -36,4 +36,4 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Discord](Discord)
 * [Website](https://www.turnracing.com/)
 
-Have a recommendation or noticed an issue? Post in #wiki-suggestions on our Discord! 👍 
+Have a recommendation or noticed an issue? Post in #wiki-suggestions on our [Discord](https://discord.gg/turnracing)! 👍 
