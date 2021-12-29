@@ -2,21 +2,21 @@ It's important to understand the difference between a rotary encoder and a rotar
 
 Here are some rotary encoder recommendations,
 
-Manufacturer | Part Number | Detents | Detent Strength | Switch Operating Force | Shaft Length | Shaft Diameter | Shaft Type | Mounting Hole Size | Link | Datasheet
+Manufacturer | Part Number | Detents | Detent Strength | Switch Operating Force | Shaft Length | Shaft Diameter | Shaft Type | Link | Datasheet
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
-Bourns | PEC11H-4015F-S0016 | 16 | 210 gf-cm | 610 gf | 15mm | 6.35mm | Flat | M7 | https://octopart.com/pec11h-4015f-s0016-bourns-109404204?r=sp | https://www.bourns.com/docs/product-datasheets/pec11h.pdf
-CTS | 288T232R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 25.4mm | 6.35mm | Round | 3/8-32UNEF-2A | https://octopart.com/288t232r161a2-cts+components-1280920?r=sp | https://www.ctscorp.com/download/21275/
-CTS | 288T220R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 15.8mm | 6.35mm | Round | 3/8-32UNEF-2A | https://octopart.com/288t220r161a2-cts+components-82204909?r=sp | https://www.ctscorp.com/download/21275/
-CTS | 288V232R161B2 | 16 | 100-500 gf-cm | N/A (No Switch) | 25.4mm | 6.35mm | Round | 3/8-32UNEF-2A | https://octopart.com/288v232r161b2-cts+components-1438034?r=sp | https://www.ctscorp.com/download/21275/
-CTS | 288V220R161B2 | 16 | 100-500 gf-cm | N/A (No Switch) | 15.8mm | 6.35mm | Round | 3/8-32UNEF-2A | https://octopart.com/288v220r161b2-cts+components-118681499?r=sp | https://www.ctscorp.com/download/21275/
-Elma | E33-VT0G0-M01T | 16 | 450 gf-cm | N/A (No Switch) | 15.5mm | 6.35mm | Flat | M7 | | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
-Elma | E33-VT630-M03T | 16 | 250 gf-cm | 610 gf | 7mm | 6.35mm | Flat | M7 | https://octopart.com/e33-vt630-m03t-elma+electronic-24207840?r=sp | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
-N/A | EC11 | Unknown | Unknown | Unknown | 15mm | 6.35mm | Splined | 7mm | https://www.aliexpress.com/item/10000056483250.html | 
+Bourns | PEC11H-4015F-S0016 | 16 | 210 gf-cm | 610 gf | 15mm | 6.35mm | Flat | https://octopart.com/pec11h-4015f-s0016-bourns-109404204?r=sp | https://www.bourns.com/docs/product-datasheets/pec11h.pdf
+CTS | 288T232R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 25.4mm | 6.35mm | Round | https://octopart.com/288t232r161a2-cts+components-1280920?r=sp | https://www.ctscorp.com/download/21275/
+CTS | 288T220R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 15.8mm | 6.35mm | Round | https://octopart.com/288t220r161a2-cts+components-82204909?r=sp | https://www.ctscorp.com/download/21275/
+CTS | 288V232R161B2 | 16 | 100-500 gf-cm | N/A (No Switch) | 25.4mm | 6.35mm | Round | https://octopart.com/288v232r161b2-cts+components-1438034?r=sp | https://www.ctscorp.com/download/21275/
+CTS | 288V220R161B2 | 16 | 100-500 gf-cm | N/A (No Switch) | 15.8mm | 6.35mm | Round | https://octopart.com/288v220r161b2-cts+components-118681499?r=sp | https://www.ctscorp.com/download/21275/
+Elma | E33-VT0G0-M01T | 16 | 450 gf-cm | N/A (No Switch) | 15.5mm | 6.35mm | Flat | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
+Elma | E33-VT630-M03T | 16 | 250 gf-cm | 610 gf | 7mm | 6.35mm | Flat | https://octopart.com/e33-vt630-m03t-elma+electronic-24207840?r=sp | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
+N/A | EC11 | Unknown | Unknown | Unknown | 15mm | 6.35mm | Splined | https://www.aliexpress.com/item/10000056483250.html | 
 
 Here are some rotary switch recommendations. In order to use your typical 6.5mm rotary knob with a Grayhill you can use the [TE Connectivity KR104 Adapter](https://www.te.com/usa-en/product-1825620-1.html).
 
-Manufacturer | Part Number | Positions | Detent Strength | Shaft Diameter | Mounting Hole Size | Link | Datasheet
+Manufacturer | Part Number | Positions | Detent Strength | Shaft Diameter | Link | Datasheet
 --- | --- | --- | --- | --- | --- | --- | --- | 
-Grayhill | 56DP30-01-1-AJN | 12 (Adjustable) | 540 gf-cm | 3.2mm | 6.5mm | https://octopart.com/56dp30-01-1-ajn-grayhill-13057 | 
-Leo Bodnar | BBI-12 | 12 | Unknown | 6.35 | Unknown | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207
-Leo Bodnar | SLI-12 | 12 | Unknown | 6.35 | Unknown | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201
+Grayhill | 56DP30-01-1-AJN | 12 (Adjustable) | 540 gf-cm | 3.2mm | https://octopart.com/56dp30-01-1-ajn-grayhill-13057 | 
+Leo Bodnar | BBI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207
+Leo Bodnar | SLI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201
