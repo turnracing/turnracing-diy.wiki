@@ -27,5 +27,6 @@ _We advise you middle mouse click links so that they open in a new tab!_
 * [Button Plates](Button-Plates)
 
 ***
-### Community
-[Our Discord](Discord)
+### Turn Racing Community
+* [Discord](Discord)
+* [Website](Website)
