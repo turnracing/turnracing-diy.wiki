@@ -35,3 +35,5 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 ### Turn Racing Community
 * [Discord](Discord)
 * [Website](https://www.turnracing.com/)
+
+Have a recommendation? Post in #wiki-suggestions on our Discord! 👍 
