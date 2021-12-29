@@ -25,6 +25,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Rotaries](Rotaries)
 * [Joysticks](Joysticks)
 * [Connectors](Connectors)
+* [Controller Boards](Controller-Boards)
 * [Displays](Displays)
 * [LEDs](LEDs)
 * [Wheels](Wheels)
