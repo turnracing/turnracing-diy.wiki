@@ -4,9 +4,26 @@ Depending on what material you use, will decide how thick it needs to be to prev
 
 Here's a chart to decide on the thickness of your plate, it is not definitive though and you should use your best judgement.
 
+### Front Plate
 **Material** | **Thickness** | **Strength** | **Cost**
 --- | --- | --- | ---
 Carbon Fiber | 4-6mm | ★★★★ | $$$
 Aluminium | 3-4mm | ★★★★★ | $$$
 Steel | 3-4mm | ★★★★★ | $$
+Acrylic | 3mm | ★★★ | $
+
+### Rear Plate
+**Material** | **Thickness** | **Strength** | **Cost**
+--- | --- | --- | ---
+Carbon Fiber | 2-3mm | ★★★★ | $$$
+Aluminium | 2-3mm | ★★★★★ | $$$
+Steel | 2-3mm | ★★★★★ | $$
+Acrylic | 3mm | ★★★ | $
+
+### Button Plate
+**Material** | **Thickness** | **Strength** | **Cost**
+--- | --- | --- | ---
+Carbon Fiber | 3-4mm | ★★★★ | $$$
+Aluminium | 2-3mm | ★★★★★ | $$$
+Steel | 2-3mm | ★★★★★ | $$
 Acrylic | 3mm | ★★★ | $
