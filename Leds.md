@@ -1,6 +1,6 @@
 Here are some LED recommendations,
 
-### LED List
+### Adressable LED List
 Manufacturer | Part Number | Package Type | Dimensions | Link | Datasheet
 --- | --- | --- | --- | --- | ---
 Worldsemi| WS2812B-5050 | SMD | 5mm x 5mm | https://www.tme.eu/Document/64e8d425b90f84990264129a9679149c/WS2812B-V5.pdf | 
