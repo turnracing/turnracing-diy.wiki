@@ -3,6 +3,7 @@ First of all, you must learn how to solder! The most common issue with making DI
 ### Soldering 101 Chart
 
 ![Adafruit Soldering 101](https://github.com/spookeo/turnracing-diy/blob/main/Wiki%20Images/adafruit_soldering101.png)
+_[Image courtesy of Adafruit](https://blog.adafruit.com/2016/12/26/new-reference-card-soldering-101/)_
 
 Watch this short video before you begin, it contains some very helpful tips and tricks when it comes to soldering.
 
