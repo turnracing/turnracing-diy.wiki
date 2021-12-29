@@ -1,4 +1,4 @@
-Here are some push button recommendations, please read the datasheet to confirm the part number is what you require, we take no responsibility.
+Here are some push button recommendations,
 
 ### Push Button List
 Manufacturer | Name | Part Number| Color | Operating Force | Mounting Hole Size | Cost | Link | Datasheet
