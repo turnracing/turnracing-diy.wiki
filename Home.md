@@ -15,7 +15,7 @@ _We advise you middle mouse click links so that they open in a new tab!_
 
 ### Design Tips
 * [CAD Modelling](CAD-Modelling)
-* [PCB Design](CAD-Modelling)
+* [PCB Design](PCB-Design)
 
 ***
 ### Database
