@@ -2,6 +2,7 @@ It's important to understand the difference between a rotary encoder and a rotar
 
 Here are some rotary encoder recommendations,
 
+### Rotary Encoder List
 Manufacturer | Part Number | Detents | Detent Strength | Switch Operating Force | Shaft Length | Shaft Diameter | Shaft Type | Link | Datasheet
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
 Bourns | PEC11H-4015F-S0016 | 16 | 210 gf-cm | 610 gf | 15mm | 6.35mm | Flat | https://octopart.com/pec11h-4015f-s0016-bourns-109404204?r=sp | https://www.bourns.com/docs/product-datasheets/pec11h.pdf
@@ -15,6 +16,7 @@ N/A | EC11 | Unknown | Unknown | Unknown | 15mm | 6.35mm | Splined | https://www
 
 Here are some rotary switch recommendations. In order to use your typical 6.5mm rotary knob with a Grayhill 56 series you can use the [TE Connectivity KR104 Adapter](https://www.te.com/usa-en/product-1825620-1.html).
 
+### Rotary Switch List
 Manufacturer | Part Number | Positions | Detent Strength | Shaft Diameter | Link | Datasheet
 --- | --- | --- | --- | --- | --- | --- 
 Grayhill | 56DP30-01-1-AJN | 12 (Adjustable) | 540 gf-cm | 3.2mm | https://octopart.com/56dp30-01-1-ajn-grayhill-13057 | 
