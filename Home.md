@@ -29,4 +29,4 @@ _We advise you middle mouse click links so that they open in a new tab!_
 ***
 ### Turn Racing Community
 * [Discord](Discord)
-* [Website](Website)
+* [Website](https://www.turnracing.com/)
