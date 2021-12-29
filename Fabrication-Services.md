@@ -2,7 +2,7 @@ There are many places where you can get things fabricated for you, this is espec
 
 For this reason, we recommend that you use a service from below that can provide good quality CNC'd Carbon Fiber (or other material) parts or plates for prices you would not believe when compared to some other offerings.
 
-### Fabricators
+### Fabricator List
 **Company** | **Location** | **Service Offered** | **Contact Email** | **Link**
 --- | --- | --- | --- | ---
 SZGDC Tech | China | CNC Carbon Fiber | michelle@szgdctech.com  | [Link](https://www.aliexpress.com/item/4001125003413.html)
