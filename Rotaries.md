@@ -5,11 +5,13 @@ Here are some rotary encoder recommendations,
 Manufacturer | Part Number | Detents | Detent Strength | Switch Operating Force | Shaft Length | Shaft Diameter | Shaft Type | Mounting Hole Size | Cost | Link | Datasheet
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 Bourns | PEC11H | PEC11H-4015F-S0016 | 16 | 210 gf-cm | 610 gf | 15mm | 6.35mm | Flat | M7 | $3 | https://octopart.com/pec11h-4015f-s0016-bourns-109404204?r=sp | https://www.bourns.com/docs/product-datasheets/pec11h.pdf
-CTS | 288T232R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 25.4mm | 6.35mm | Round3 | /8-32UNEF-2A | https://octopart.com/288t232r161a2-cts+components-1280920?r=sp | https://www.ctscorp.com/download/21275/
-
-
-
-N/A | Ali Express 15mm Encoder | EC11 | Unknown | Unknown | Unknown | 15mm | 6.35mm | Splined | 7mm | $1 | https://www.aliexpress.com/item/10000056483250.html  | 
+CTS | 288T232R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 25.4mm | 6.35mm | Round3 | 3/8-32UNEF-2A | https://octopart.com/288t232r161a2-cts+components-1280920?r=sp | https://www.ctscorp.com/download/21275/
+CTS | 288T220R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 15.8mm | 6.35mm | Round3 | 3/8-32UNEF-2A | https://octopart.com/288t220r161a2-cts+components-82204909?r=sp | https://www.ctscorp.com/download/21275/
+CTS | 288V232R161B2 | 16 | 100-500 gf-cm | N/A (No Switch) | 25.4mm | 6.35mm | Round3 | 3/8-32UNEF-2A | https://octopart.com/288v232r161b2-cts+components-1438034?r=sp | https://www.ctscorp.com/download/21275/
+CTS | 288V220R161B2 | 16 | 100-500 gf-cm | N/A (No Switch) | 15.8mm | 6.35mm | Round3 | 3/8-32UNEF-2A | https://octopart.com/288v220r161b2-cts+components-118681499?r=sp | https://www.ctscorp.com/download/21275/
+Elma | E33-VT0G0-M01T | 16 | 450 gf-cm | N/A (No Switch) | 15.5mm | 6.35mm | Flat | M7 | | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
+Elma | E33-VT630-M03T | 16 | 250 gf-cm | 610 gf | 7mm | 6.35mm | Flat | M7 | https://octopart.com/e33-vt630-m03t-elma+electronic-24207840?r=sp | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
+N/A | EC11 | Unknown | Unknown | Unknown | 15mm | 6.35mm | Splined | 7mm | https://www.aliexpress.com/item/10000056483250.html | 
 
 
 
