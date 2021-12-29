@@ -8,4 +8,5 @@ For this reason, we recommend that you use a service from below that can provide
 SZGDC Tech | China | CNC Carbon Fiber | michelle@szgdctech.com  | [Link](https://www.aliexpress.com/item/4001125003413.html)
 Sunlike | China | CNC Carbon Fiber | info@sunlikeec.com  | [Link](https://www.aliexpress.com/item/4000389892453.html)
 JTRMachine | China | CNC Alloy | sales@jtrmachine.com | [Link](https://www.jtrmachine.com/)
+JinJiuy | China | CNC Carbon Fiber | daisy@jinjiuyi.net | [Link](https://www.jinjiuyi.net)
 SendCutSend | USA | Laser Cut Aluminum/Steel, CNC Carbon Fiber | support@sendcutsend.com | [Link](https://sendcutsend.com/)
