@@ -24,6 +24,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Tactile Buttons](Tactile-Buttons)
 * [Rotaries](Rotaries)
 * [Joysticks](Joysticks)
+* [Connectors](Connectors)
 * [Displays](Displays)
 * [LEDs](LEDs)
 * [Wheels](Wheels)
