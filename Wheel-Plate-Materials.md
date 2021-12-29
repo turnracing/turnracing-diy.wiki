@@ -1,8 +1,8 @@
-You can use many different kinds of materials for your wheel plates, the most common are Carbon Fiber, Alloy. Other materials that you could use are Steel, Acrylic or even Wood.
+You can use many different kinds of materials for your wheel plates, the most common are Carbon Fiber and Aluminium. Other materials that you could use are Steel, Acrylic or even Wood.
 
-Depending on what material you use, will decide how thick it needs to be to prevent flexing, this does however also depend on your design. If you're using a back cover that spans most of the plate, then you won't need it to be so thick, however, if you're just using a central hub, you should go for the thickest possible.
+Depending on what material you use, will decide how thick it needs to be to prevent any flexing, this does however also depend on your design and what it's used for. If you're using a 3D printed or aluminium back cover that spans most of the plate, then you won't need it to be so thick, however, if you're just using a cylindrical hub or spacer, you should go for the thicker option.
 
-Here's a chart to decide on the thickness of your plate, it is not definitive though and you should use your best judgement.
+Here's a chart to help you decide on the thickness of your plate, it is not definitive though and you should use your best judgement.
 
 ### Front Plate
 **Material** | **Thickness** | **Strength** | **Cost**
