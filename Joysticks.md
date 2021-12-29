@@ -1,4 +1,4 @@
-Here are some rotary encoder recommendations,
+Here are some joystick recommendations. The ALPS RKJXT1F42001 is also known as the Funky Switch used by Fanatec.
 
 ### Joystick List
 Manufacturer | Part Number | Positions | Detents | Detent Strength | Switch Operating Force | Link | Datasheet
