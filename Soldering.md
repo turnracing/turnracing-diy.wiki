@@ -13,3 +13,8 @@ Watch this short video before you begin, it contains some very helpful tips and 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=QKbJxytERvg
 " target="_blank"><img src="http://img.youtube.com/vi/QKbJxytERvg/0.jpg" 
 alt="Collin's Lab: Soldering" width="800" height="480" border="10" /></a>
+
+### SDG #052 How to look after your soldering iron tip - Soldering Techniques #01
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=yTcxn773G-4
+" target="_blank"><img src="http://img.youtube.com/vi/yTcxn773G-4/0.jpg" 
+alt="Collin's Lab: Soldering" width="800" height="480" border="10" /></a>
