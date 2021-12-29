@@ -3,7 +3,7 @@ It's important to understand the difference between a rotary encoder and a rotar
 Here are some rotary encoder recommendations,
 
 Manufacturer | Part Number | Detents | Detent Strength | Switch Operating Force | Shaft Length | Shaft Diameter | Shaft Type | Link | Datasheet
---- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
 Bourns | PEC11H-4015F-S0016 | 16 | 210 gf-cm | 610 gf | 15mm | 6.35mm | Flat | https://octopart.com/pec11h-4015f-s0016-bourns-109404204?r=sp | https://www.bourns.com/docs/product-datasheets/pec11h.pdf
 CTS | 288T232R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 25.4mm | 6.35mm | Round | https://octopart.com/288t232r161a2-cts+components-1280920?r=sp | https://www.ctscorp.com/download/21275/
 CTS | 288T220R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 15.8mm | 6.35mm | Round | https://octopart.com/288t220r161a2-cts+components-82204909?r=sp | https://www.ctscorp.com/download/21275/
@@ -16,7 +16,7 @@ N/A | EC11 | Unknown | Unknown | Unknown | 15mm | 6.35mm | Splined | https://www
 Here are some rotary switch recommendations. In order to use your typical 6.5mm rotary knob with a Grayhill you can use the [TE Connectivity KR104 Adapter](https://www.te.com/usa-en/product-1825620-1.html).
 
 Manufacturer | Part Number | Positions | Detent Strength | Shaft Diameter | Link | Datasheet
---- | --- | --- | --- | --- | --- | --- | --- | 
+--- | --- | --- | --- | --- | --- | --- 
 Grayhill | 56DP30-01-1-AJN | 12 (Adjustable) | 540 gf-cm | 3.2mm | https://octopart.com/56dp30-01-1-ajn-grayhill-13057 | 
 Leo Bodnar | BBI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207
 Leo Bodnar | SLI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201
