@@ -13,6 +13,10 @@ _We advise you middle mouse click links so that they open in a new tab!_
 * [Wheel Plate Materials](Wheel-Plate-Materials)
 * [Fabrication Services](Fabrication-Services)
 
+### Design Tips
+* [CAD Modelling](CAD-Modelling)
+* [PCB Design](CAD-Modelling)
+
 ***
 ### Database
 * [Buttons](Buttons)
