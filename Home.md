@@ -3,7 +3,9 @@
 
 # Welcome to the Turn Racing DIY Wiki!
 
-Here you will find a wealth of information, resources and links for everything about DIY steering wheels.
+Here you will find a wealth of information, resources and links for everything about DIY steering wheels. 
+
+_We advise you middle mouse click links so that they open in a new tab!_
 
 ### New to DIY?
 * [Soldering](Soldering)
