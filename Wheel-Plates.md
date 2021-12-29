@@ -6,7 +6,7 @@ Here's a chart to decide on the thickness of your plate, it is not definitive th
 
 **Material** | **Thickness** | **Strength** | **Cost**
 --- | --- | --- | ---
-Carbon Fiber | 4-6mm | ★★★★ | ££
-Aluminium | 3-4mm | ★★★★★ | ££
-Steel | 3-4mm | ★★★★★ | £
+Carbon Fiber | 4-6mm | ★★★★ | £££
+Aluminium | 3-4mm | ★★★★★ | £££
+Steel | 3-4mm | ★★★★★ | ££
 Acrylic | 3mm | ★★★ | £
