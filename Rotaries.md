@@ -2,7 +2,7 @@ It's important to understand the difference between a rotary encoder and a rotar
 
 Here are some rotary encoder recommendations,
 
-**Manufacturer** | Part Number | Detents | Detent Strength | Switch Operating Force | Shaft Length | Shaft Diameter | Shaft Type | Mounting Hole Size | Link | Datasheet**
+Manufacturer | Part Number | Detents | Detent Strength | Switch Operating Force | Shaft Length | Shaft Diameter | Shaft Type | Mounting Hole Size | Link | Datasheet
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 Bourns | PEC11H-4015F-S0016 | 16 | 210 gf-cm | 610 gf | 15mm | 6.35mm | Flat | M7 | https://octopart.com/pec11h-4015f-s0016-bourns-109404204?r=sp | https://www.bourns.com/docs/product-datasheets/pec11h.pdf
 CTS | 288T232R161A2 | 16 | 100-500 gf-cm | N/A (No Switch) | 25.4mm | 6.35mm | Round | 3/8-32UNEF-2A | https://octopart.com/288t232r161a2-cts+components-1280920?r=sp | https://www.ctscorp.com/download/21275/
