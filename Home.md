@@ -7,9 +7,9 @@ Here you will find a wealth of information, resources and links for everything a
 
 ### New to DIY?
 * [Soldering](Soldering)
-* [Wheel Dimensions](Wheel%20Dimensions)
-* [Wheel Plate Materials](Wheel%20Plate%20Materials)
-* [Fabrication Services](Fabrication%20Services)
+* [Wheel Dimensions](Wheel-Dimensions)
+* [Wheel Plate Materials](Wheel-Plate-Materials)
+* [Fabrication Services](Fabrication-Services)
 
 ***
 ### Database
@@ -18,7 +18,7 @@ Here you will find a wealth of information, resources and links for everything a
 * [Displays](Displays)
 * [LEDs](Leds)
 * [Wheels](Wheels)
-* [Button Plates](Button%20Plates)
+* [Button Plates](Button-Plates)
 
 ***
 ### Community
