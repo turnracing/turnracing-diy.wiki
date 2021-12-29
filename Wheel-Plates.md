@@ -4,7 +4,9 @@ Depending on what material you use, will decide how thick it needs to be to prev
 
 Here's a chart to decide on the thickness of your plate, it is not definitive though and you should use your best judgement.
 
-**Material** | **Thickness** | **Cost**
---- | --- | ---
-Ali Express Metal | 12QX.BK-BL | Black
-Otto P9 Flush Dome | P9-111122 | Black 
+**Material** | **Thickness** | **Strength** | **Cost**
+--- | --- | --- | ---
+Carbon Fiber | 4-6mm | ★★★★ | ££
+Aluminium | 3-4mm | ★★★★★ | ££
+Steel | 3-4mm | ★★★★★ | £
+Acrylic | 3mm | ★★★ | £
