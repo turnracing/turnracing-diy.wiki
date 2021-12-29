@@ -8,7 +8,7 @@ Here you will find a wealth of information, resources and links for everything a
 ### New to DIY?
 * [Soldering](Soldering)
 * [Wheel Dimensions](Wheel%20Dimensions)
-* [Wheel Plates](Wheel%20Plates)
+* [Wheel Plate Materials](Wheel%20Plate%20Materials)
 
 ***
 ### Database
