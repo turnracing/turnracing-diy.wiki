@@ -1,5 +1,7 @@
 First of all, you must learn how to solder! The most common issue with making DIY steering wheels is bad solder joints. We suggest getting some [practice solder boards](https://www.amazon.co.uk/Gikfun-Electronic-Soldering-Practice-AT89C2051/dp/B07PNN3NYF/), because not only do you need to understand how to solder, you also need to get in some practice before you do it on your expensive electronics.
 
+It's recommended to use good quality solder with a clean solder tip, as this will impact your experience and results dramatically.
+
 ### Soldering 101 Chart
 
 ![Adafruit Soldering 101](https://github.com/spookeo/turnracing-diy/blob/main/Wiki%20Images/adafruit_soldering101.png)
