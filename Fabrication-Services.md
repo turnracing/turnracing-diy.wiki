@@ -1,6 +1,6 @@
 There are many places where you can get things fabricated for you, this is especially useful when using Carbon Fiber for parts as it is _highly **NOT** recommended_ that you attempt to cut it at home, by hand or with a CNC (unless you know **EXACTLY** what you're doing to handle and dispose of Carbon Fiber dust etc.)
 
-For this reason, we recommend that you use a service from below that can provide good quality CNC'd Carbon Plates for prices you would not believe when compared to some places.
+For this reason, we recommend that you use a service from below that can provide good quality CNC'd Carbon Fiber (or other material) parts or plates for prices you would not believe when compared to some other offerings.
 
 ### Fabricators
 **Company** | **Location** | **Service Offered** | **Contact Email** | **Link**
