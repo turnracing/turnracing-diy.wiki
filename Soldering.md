@@ -2,6 +2,7 @@ First of all, you must learn how to solder! The most common issue with making DI
 
 Watch this short video before you begin, it contains some very helpful tips and tricks when it comes to soldering.
 
+![Adafruit Soldering 101](https://github.com/spookeo/turnracing-diy/blob/main/Wiki%20Images/adafruit_soldering101.png)
 
 ### Collin's Lab: Soldering by Adafruit Industries
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=QKbJxytERvg
