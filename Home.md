@@ -19,7 +19,8 @@ _We advise you middle mouse click links so that they open in a new tab!_
 
 ***
 ### Database
-* [Buttons](Buttons)
+* [Push Buttons](Push-Buttons)
+* [Tactile Buttons](Tactile-Buttons)
 * [Rotaries](Rotaries)
 * [Displays](Displays)
 * [LEDs](Leds)
