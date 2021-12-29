@@ -23,8 +23,9 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Push Buttons](Push-Buttons)
 * [Tactile Buttons](Tactile-Buttons)
 * [Rotaries](Rotaries)
+* [Joysticks](Joysticks)
 * [Displays](Displays)
-* [LEDs](Leds)
+* [LEDs](LEDs)
 * [Wheels](Wheels)
 * [Button Plates](Button-Plates)
 
