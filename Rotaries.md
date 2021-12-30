@@ -22,3 +22,5 @@ Manufacturer | Part Number | Positions | Detent Strength | Shaft Diameter | Link
 Grayhill | 56DP30-01-1-AJN | 12 (Adjustable) | 540 gf-cm | 3.2mm | https://octopart.com/56dp30-01-1-ajn-grayhill-13057 | 
 Leo Bodnar | BBI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207
 Leo Bodnar | SLI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201
+
+**_Note: the Leo Bodnar rotary switches only work with specific Leo Bodnar control boards._**
