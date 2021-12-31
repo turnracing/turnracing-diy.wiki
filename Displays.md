@@ -11,4 +11,4 @@ VoCore | 4" | N/A | Yes | 480 x 800 | 25FPS | 0.5W | Micro USB | https://vocore.
 VoCore | 4.3" | N/A | Yes | 480 x 800 | 25FPS | 0.6W | Micro USB | https://vocore.io/screen.html
 VoCore | 5" | N/A | Yes | 480 x 854 | 25FPS | 0.65W | Micro USB | https://vocore.io/screen.html
 
-**_Note: If you're using SimHub to power the screen you will need license to unlock high frame rate_**
+**_Note: If you're using SimHub to run the screen you will need a license to unlock high frame rate_**
