@@ -10,7 +10,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 
 ### New to DIY?
 * [Soldering](Soldering)
-* [Wheel Dimensions](Wheel-Dimensions)
+* [Wheel Sizes](Wheel-Dimensions)
 * [Wheel Plate Materials](Wheel-Plate-Materials)
 * [Fabrication Services](Fabrication-Services)
 
