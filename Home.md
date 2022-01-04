@@ -16,6 +16,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 
 ### Design Tips
 * [CAD Modelling](CAD-Modelling)
+* [Learning CAD](Learning-CAD)
 * [Allowance and Tolerance](Allowance-and-Tolerance)
 * [PCB Design](PCB-Design)
 
