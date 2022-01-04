@@ -1,3 +1,9 @@
+When designing your own wheels, you need to keep in mind allowances and the tolerances of your parts. Allowance, in engineering and machining terms put simply, is the difference between a part not fitting and fitting together. Tolerance is the variation of a part, due to its properties, conditions or the way it is machined.
+
+Most fabrication services, whether it's for a CNC'd part from carbon fiber or aluminium, will share their expected tolerances, typically you're looking at a deviation of ±0.2-0.3mm of your specified nominal dimension. This is the same for having custom PCB's routed.
+
+To make sure parts fit together as planned, you need to consider these factors. A standard rule of thumb would be to give your parts 
+
 
 ### Fits and Tolerances: How to Design Stuff that Fits Together
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=2429BVMrZ4A
