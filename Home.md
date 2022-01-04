@@ -14,10 +14,8 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Wheel Plate Materials](Wheel-Plate-Materials)
 * [Fabrication Services](Fabrication-Services)
 
-### Design Tips
+### Designing
 * [CAD Modelling](CAD-Modelling)
-* [Learning CAD](Learning-CAD)
-* [Allowance and Tolerance](Allowance-and-Tolerance)
 * [PCB Design](PCB-Design)
 
 ***
