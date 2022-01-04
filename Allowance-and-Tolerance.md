@@ -4,7 +4,7 @@ Most fabrication services, whether it's for a CNC'd part from carbon fiber or al
 
 To make sure parts fit together as planned, you need to consider these factors. You may find that you need to do some manual sanding of parts if they are too tight, to get the fit that you want, alternatively, you can give your part some extra space, AKA some allowance. It really comes down to what the part is and how important a tight fit is. 
 
-Simply put, you're very unlikely to fit a 12mm aviation connector into a 12mm hole, whereas if you make that hole 12.2mm, it will most likely fit, albeit a little loosely.
+Simply put, you're very unlikely to fit a 12mm aviation connector into a 12mm hole, whereas if you make that hole 12.2mm, it will. In this case a little loose but as it has a nut to keep it put, that's not an issue. For shifters or something that moves, this is far more important and may require a few prototypes to get right.
 
 Check out these videos for some more information on this topic.
 
