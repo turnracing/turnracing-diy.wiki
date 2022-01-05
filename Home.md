@@ -20,7 +20,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 
 ***
 ### Turn Racing DIY Wheels
-* [Turn DIY Schematics](Turn-Schematics)
+* [Turn DIY Schematics](Turn-DIY-Schematics)
 * [Turn DIY Files](Turn-DIY-Files)
 
 ### Database
