@@ -4,4 +4,4 @@ If you can’t find your specific wheel and want to get it as close as possible,
 
 Remember to factor in the weight of what you’re building, and how your wheelbase will cope with it!
 
-![wheel-size-chart-dark](https://github.com/spookeo/turnracing-diy/blob/main/Wiki%20Images/wheel-size-chart-dark.png)
+![wheel-size-chart-dark](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/wheel-size-chart-dark.png)
