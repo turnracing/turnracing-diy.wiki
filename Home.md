@@ -10,9 +10,9 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 
 ### New to DIY?
 * [Soldering](Soldering)
+* [Wiring](Wiring)
 * [Wheel Sizes](Wheel-Sizes)
 * [Wheel Plate Materials](Wheel-Plate-Materials)
-* [Fabrication Services](Fabrication-Services)
 
 ### Designing
 * [CAD Modelling](CAD-Modelling)
@@ -25,6 +25,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 
 ***
 ### Database
+* [Fabrication Services](Fabrication-Services)
 * [Push Buttons](Push-Buttons)
 * [Tactile Buttons](Tactile-Buttons)
 * [Rotaries](Rotaries)
