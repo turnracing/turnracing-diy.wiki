@@ -1,4 +1,4 @@
-![turn-wiki-logo-dark](https://github.com/spookeo/turnracing-diy/blob/main/Wiki%20Images/turn-wiki-dark.png)
+![turn-wiki-logo-dark](https://github.com/spookeo/turnracing-diy/blob/main/Wiki-Images/turn-wiki-dark.png)
 
 # Welcome to the Turn Racing DIY Wiki!
 
