@@ -1,0 +1,1 @@
+![turn-r8-schematic](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/Schematics/R8.png)
