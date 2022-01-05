@@ -1,0 +1,1 @@
+![turn-gt-schematic](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/Schematics/GT.png)
