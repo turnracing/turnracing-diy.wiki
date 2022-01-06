@@ -17,6 +17,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 ### Designing Tips
 * [CAD Modelling](CAD-Modelling)
 * [PCB Design](PCB-Design)
+* [3D Printing](3D-Printing)
 
 ### Part Ordering Tips
 * [Carbon Weave Orientation Diagrams](Carbon-Weave-Orientation-Diagrams)
