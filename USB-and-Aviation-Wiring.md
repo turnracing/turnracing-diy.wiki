@@ -1,3 +1,1 @@
-Temporary - will replace.
-
-![usb-connector-pinout](https://www.moddiy.com/product_images/uploaded_images/patillaje-conector-usb.jpg)
+![usb-aviation-pinout](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/USB%20and%20Aviation%20Wiring.jpg)
