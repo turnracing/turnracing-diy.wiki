@@ -14,9 +14,12 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Wheel Sizes](Wheel-Sizes)
 * [Wheel Plate Materials](Wheel-Plate-Materials)
 
-### Designing
+### Designing Tips
 * [CAD Modelling](CAD-Modelling)
 * [PCB Design](PCB-Design)
+
+### Part Ordering Tips
+* [Carbon Weave Orientation Diagrams](Carbon-Weave-Orientation-Diagrams)
 
 ***
 ### Turn Racing DIY Wheels
