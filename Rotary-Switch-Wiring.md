@@ -1,1 +1,1 @@
-* Resistor Ladder(Resistor-Ladder)
+* Rotary Switch Resistor Ladder (Rotary-Switch-Resistor-Ladder)
