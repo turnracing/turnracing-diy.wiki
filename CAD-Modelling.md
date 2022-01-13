@@ -8,5 +8,5 @@ Welcome to CAD modelling, here you can find all sorts of resources and informati
 * [Designing Grips](Designing-Grips)
 
 ### Tips
-* [CAD Components](Sim-Racing-Component-CADs)
+* [CAD Components](CAD-Components)
 * [Allowance and Tolerance](Allowance-and-Tolerance)
