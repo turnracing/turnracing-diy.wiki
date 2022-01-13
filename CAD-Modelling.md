@@ -5,7 +5,7 @@ Welcome to CAD modelling, here you can find all sorts of resources and informati
 
 ### Designing Parts
 * [Creating a Wheel](Creating-a-Wheel)
-* [Creating Grips](Creating-Grips)
+* [Designing Grips](Designing-Grips)
 
 ### Tips
 * [Allowance and Tolerance](Allowance-and-Tolerance)
