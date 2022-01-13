@@ -8,7 +8,7 @@ Common things that cause USB issues:
 
 4. Too many connections in the USB line from PC to individual hardware piece  (data corruption - less is best, solder will be better than a pin)
 
-5. Incorrect wire placement (crossed wires)
+5. Incorrect wire placement (crossed wires) - [USB and Aviation Wiring](USB-and-Aviation-Wiring)
 
 6. Cables are too long (data degradation - 1.5m or less would be best. 2m might be ok..)
 
