@@ -36,20 +36,20 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 
 ***
 ### Database
-* [Fabrication Services](Fabrication-Services)
-* [Push Buttons](Push-Buttons)
-* [Tactile Buttons](Tactile-Buttons)
-* [Rotaries](Rotaries)
-* [Joysticks](Joysticks)
+* [Aviation Connectors](Aviation-Connectors)
+* [Button Plates](Button-Plates)
 * [Connectors](Connectors)
 * [Controller Boards](Controller-Boards)
-* [USB Hubs](USB-Hubs)
-* [Aviation Connectors](Aviation-Connectors)
-* [USB Cables](USB-Cables)
 * [Displays](Displays)
+* [Fabrication Services](Fabrication-Services)
+* [Joysticks](Joysticks)
 * [LEDs](LEDs)
+* [Push Buttons](Push-Buttons)
+* [Rotaries](Rotaries)
+* [Tactile Buttons](Tactile-Buttons)
+* [USB Hubs](USB-Hubs)
+* [USB Cables](USB-Cables)
 * [Wheels](Wheels)
-* [Button Plates](Button-Plates)
 
 ***
 ### Turn Racing Community
