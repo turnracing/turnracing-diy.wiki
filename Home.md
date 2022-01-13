@@ -13,7 +13,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Wiring](Wiring)
 * [Wheel Sizes](Wheel-Sizes)
 * [Wheel Plate Materials](Wheel-Plate-Materials)
-* [Grips and Materials](Grips-and-Materials)
+* [Grips and Grip Materials](Grips-and-Materials)
 
 ### Designing Tips
 * [CAD Modelling](CAD-Modelling)
