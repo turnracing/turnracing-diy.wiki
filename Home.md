@@ -15,6 +15,10 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Wheel Plate Materials](Wheel-Plate-Materials)
 * [Grips and Grip Materials](Grips-and-Materials)
 
+***
+### Troubleshooting
+* [USB Issues](USB-Issues)
+
 ### Designing Tips
 * [CAD Modelling](CAD-Modelling)
 * [PCB Design](PCB-Design)
