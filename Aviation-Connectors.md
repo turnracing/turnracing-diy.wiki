@@ -1,9 +1,11 @@
 Here are some Aviation Connector recommendations,
 
 ### Aviation Connector List
-Name | Pin Count | ADCs | Software | Link | Datasheet
---- | --- | --- | --- | --- | ---
-Zero Delay Joystick | 16 | N/A | N/A | Amazon, Ali Express, eBay | 
-Arduino Pro Micro | 18 | 9 | [SimHub](https://www.simhubdash.com/) |  Amazon, Ali Express, eBay | 
-STM32 Blue Pill | 30 | 8 | [FreeJoy](https://github.com/FreeJoy-Team/FreeJoy) |  Amazon, Ali Express, eBay | https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill.html
-Pi Pico/RP2040 | 26 | 3 (4 with RP2040) | CircuitPython/Arduino | https://www.raspberrypi.com/products/raspberry-pi-pico/ | https://www.raspberrypi.com/products/raspberry-pi-pico/
+Manufacturer | Part Number | Pin Count | Hole Diameter | Link | Datasheet
+--- | --- | --- | --- | ---
+N/A | GX12 | 4 | 12mm (Add 0.2mm clearance) | Amazon, Ali Express | N/A
+Weipu | SA1210/P | 4 | Refer to Datasheet | https://www.aliexpress.com/item/1005002816579886.html | https://www.weipuconnector.com/product/90
+Weipu | SA1212/S | 4 | Refer to Datasheet | https://www.aliexpress.com/item/1005002816579886.html | https://www.weipuconnector.com/product/86
+FGG | "Lemo" 2B | 4 | Refer to Datasheet | https://www.aliexpress.com/item/1729067237.html	
+Lumberg | SV 40 (Male) | 4 | Refer to Datasheet | https://downloads.lumberg.com/datenblaetter/en/sv.pdf
+Lumberg | KFV 40 (Female) | 4 | Refer to Datasheet | https://downloads.lumberg.com/datenblaetter/en/kfv.pdf
