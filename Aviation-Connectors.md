@@ -2,7 +2,7 @@ Here are some Aviation Connector recommendations,
 
 ### Aviation Connector List
 Manufacturer | Part Number | Pin Count | Hole Diameter | Link | Datasheet
---- | --- | --- | --- | ---
+--- | --- | --- | --- | --- | ---
 N/A | GX12 | 4 | 12mm (Add 0.2mm clearance) | Amazon, Ali Express | N/A
 Weipu | SA1210/P | 4 | Refer to Datasheet | https://www.aliexpress.com/item/1005002816579886.html | https://www.weipuconnector.com/product/90
 Weipu | SA1212/S | 4 | Refer to Datasheet | https://www.aliexpress.com/item/1005002816579886.html | https://www.weipuconnector.com/product/86
