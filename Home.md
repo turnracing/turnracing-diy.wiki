@@ -16,7 +16,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Grips and Grip Materials](Grips-and-Materials)
 
 ***
-### Troubleshooting
+### Troubleshooting Tips
 * [USB Issues](USB-Issues)
 
 ### Designing Tips
