@@ -6,6 +6,6 @@ Manufacturer | Part Number | Pin Count | Hole Diameter | Link | Datasheet
 N/A | GX12 | 4 | 12mm (Add 0.2mm clearance) | Amazon, Ali Express | N/A
 Weipu | SA1210/P | 4 | Refer to Datasheet | https://www.aliexpress.com/item/1005002816579886.html | https://www.weipuconnector.com/product/90
 Weipu | SA1212/S | 4 | Refer to Datasheet | https://www.aliexpress.com/item/1005002816579886.html | https://www.weipuconnector.com/product/86
-FGG | "Lemo" 2B | 4 | Refer to Datasheet | https://www.aliexpress.com/item/1729067237.html	
-Lumberg | SV 40 (Male) | 4 | Refer to Datasheet | https://downloads.lumberg.com/datenblaetter/en/sv.pdf
-Lumberg | KFV 40 (Female) | 4 | Refer to Datasheet | https://downloads.lumberg.com/datenblaetter/en/kfv.pdf
+FGG | "Lemo" 2B | 4 | Refer to Datasheet | https://www.aliexpress.com/item/1729067237.html | 
+Lumberg | SV 40 (Male) | 4 | Refer to Datasheet | https://downloads.lumberg.com/datenblaetter/en/sv.pdf | 
+Lumberg | KFV 40 (Female) | 4 | Refer to Datasheet | https://downloads.lumberg.com/datenblaetter/en/kfv.pdf | 
