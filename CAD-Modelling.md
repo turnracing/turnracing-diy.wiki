@@ -4,7 +4,7 @@ Welcome to CAD modelling, here you can find all sorts of resources and informati
 * [Learning CAD](Learning-CAD)
 
 ### Designing Parts
-* [Creating a Wheel](Creating-a-Wheel)
+* [Building a Wheel](Building-a-Wheel)
 * [Designing Grips](Designing-Grips)
 
 ### Tips
