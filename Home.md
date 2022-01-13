@@ -44,6 +44,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Connectors](Connectors)
 * [Controller Boards](Controller-Boards)
 * [USB Hubs](USB-Hubs)
+* [USB Connectors](USB-Connectors)
 * [USB Cables](USB-Cables)
 * [Displays](Displays)
 * [LEDs](LEDs)
