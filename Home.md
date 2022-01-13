@@ -43,6 +43,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Joysticks](Joysticks)
 * [Connectors](Connectors)
 * [Controller Boards](Controller-Boards)
+* [USB Hubs](USB-Hubs)
 * [Displays](Displays)
 * [LEDs](LEDs)
 * [Wheels](Wheels)
