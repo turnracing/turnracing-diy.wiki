@@ -22,6 +22,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 
 ### Part Ordering Tips
 * [Carbon Weave Orientation Diagrams](Carbon-Weave-Orientation-Diagrams)
+* [Step Files and Drawings](Step-Files-and-Drawings)
 * [Datasheets](Datasheets)
 
 ***
