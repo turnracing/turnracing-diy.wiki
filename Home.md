@@ -38,7 +38,6 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 ### Database
 * [Aviation Connectors](Aviation-Connectors)
 * [Button Plates](Button-Plates)
-* [Connectors](Connectors)
 * [Controller Boards](Controller-Boards)
 * [Displays](Displays)
 * [Fabrication Services](Fabrication-Services)
