@@ -16,9 +16,6 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Grips and Grip Materials](Grips-and-Materials)
 
 ***
-### Troubleshooting Tips
-* [USB Issues](USB-Issues)
-
 ### Part Ordering Tips
 * [Carbon Weave Orientation Diagrams](Carbon-Weave-Orientation-Diagrams)
 * [Step Files and Drawings](Step-Files-and-Drawings)
@@ -33,6 +30,9 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 ### Turn Racing DIY Wheels
 * [Turn DIY Schematics](Turn-DIY-Schematics)
 * [Turn DIY Files](Turn-DIY-Files)
+
+### Troubleshooting Tips
+* [USB Issues](USB-Issues)
 
 ***
 ### Database
