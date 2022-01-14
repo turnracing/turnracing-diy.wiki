@@ -10,3 +10,4 @@ Welcome to CAD modelling, here you can find all sorts of resources and informati
 ### Tips
 * [CAD Components](CAD-Components)
 * [Allowance and Tolerance](Allowance-and-Tolerance)
+* [CAD Drawings](Step-Files-and-Drawings)
