@@ -52,7 +52,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 
 ***
 ### Turn Racing Community
-* [Discord](Discord)
+* [Discord](https://discord.gg/turnracing)
 * [Website](https://www.turnracing.com/)
 
 Have a recommendation or noticed an issue? Post in #wiki-chat on our [Discord](https://discord.gg/turnracing)! 👍 
