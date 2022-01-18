@@ -1,4 +1,4 @@
-Here's a DIY method of molding your own grips from polyurethane. It involves a 3D printed mold, which is post-processed to make it smooth, and Smooth-On PMC-746.
+Here's a DIY method of molding your own grips from polyurethane. It involves a 3D printed mold, which is post-processed to make it smooth, and [Smooth-On PMC-746](https://www.smooth-on.com/products/pmc-746/).
 
 ![3d-printed-grip-molds](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/Printed%20Grip%20Molds.jpeg)
 
