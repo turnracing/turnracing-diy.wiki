@@ -14,7 +14,7 @@ Elma | E33-VT0G0-M01T | 16 | 450 gf-cm | 610 gf | 15.5mm | 6.35mm | Flat | https
 Elma | E33-VT630-M03T | 16 | 250 gf-cm | 610 gf | 7mm | 6.35mm | Flat | https://octopart.com/e33-vt630-m03t-elma+electronic-24207840?r=sp | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
 N/A | EC11 | Unknown | Unknown | Unknown | 15mm | 6.35mm | Splined | https://www.aliexpress.com/item/10000056483250.html | 
 
-Here are some rotary switch recommendations. In order to use your typical 6.5mm rotary knob with a Grayhill 56 series you can use the [TE Connectivity KR104 Adapter](https://www.te.com/usa-en/product-1825620-1.html).
+Here are some rotary switch recommendations. In order to use your typical 6.35mm rotary knob with a Grayhill 56 series you can use the [TE Connectivity KR104 Adapter](https://www.te.com/usa-en/product-1825620-1.html).
 
 ### Rotary Switch List
 Manufacturer | Part Number | Positions | Detent Strength | Shaft Diameter | Link | Datasheet
