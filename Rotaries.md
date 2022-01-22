@@ -25,4 +25,6 @@ Lorlin | CK1049 (PCB) | 12 (Adjustable with Fixed Stop) | 850 gf-cm | 6mm | http
 Leo Bodnar | BBI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207
 Leo Bodnar | SLI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201
 
+**_Note: the Lorlin rotary switches in the above have a fixed starting stop, if you require unrestricted rotation you will need to open and cut the stop. There may be a part number that does not have this but you will need to check_**
+
 **_Note: the Leo Bodnar rotary switches only work with specific Leo Bodnar control boards._**
