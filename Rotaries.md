@@ -19,7 +19,9 @@ Here are some rotary switch recommendations. In order to use your typical 6.5mm 
 ### Rotary Switch List
 Manufacturer | Part Number | Positions | Detent Strength | Shaft Diameter | Link | Datasheet
 --- | --- | --- | --- | --- | --- | --- 
-Grayhill | 56DP30-01-1-AJN | 12 (Adjustable) | 540 gf-cm | 3.2mm | https://octopart.com/56dp30-01-1-ajn-grayhill-13057 | 
+Grayhill | 56DP30-01-1-AJN | 12 (Adjustable) | 540 gf-cm | 3.2mm | https://octopart.com/56dp30-01-1-ajn-grayhill-13057 |
+Lorlin | CK1029 (Solder Tag) | 12 | 850 gf-cm | 6mm | https://octopart.com/ck1029-lorlin-2153830?r=sp | https://lorlinelectronics.co.uk/product/ck
+Lorlin | CK1049 (PCB) | 12 | 850 gf-cm | 6mm | https://octopart.com/ck1049-lorlin-5408094?r=sp | https://lorlinelectronics.co.uk/product/ck
 Leo Bodnar | BBI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=207
 Leo Bodnar | SLI-12 | 12 | Unknown | 6.35 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201 | http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=98_100&products_id=201
 
