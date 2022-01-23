@@ -11,8 +11,4 @@ Something you should note with this method is to use diodes on either the row or
 Sparkfun explains how this very well so it's worth having a read to get a better understanding - read from section "A Classic Example".
 https://learn.sparkfun.com/tutorials/button-pad-hookup-guide/all
 
-
-
-The easiest way to create the code for an Arduino is by using [SimHub](https://github.com/SHWotever/SimHub/wiki/Arduino---Button-matrix).
-
 Matrix wiring can be made a lot easier to do by creating a [Breakout Board PCB](Breakout-Board).
