@@ -2,8 +2,14 @@
 
 ### Matrix Wiring
 
-A common method with DIY is making a matrix of inputs, akin to how Keyboards work. This method of wiring is where you place inputs in a grid - the size of this grid depends on how many inputs you need and is formed with columns and rows. You connect each of these to your microcontroller, depending on the code, it will scan this all the time, either from row to column, or column to row.
+A common method with DIY is making a matrix of inputs, similar to how most Keyboards work. The benefit of matrix wiring is that you can have a large number of inputs from using a low number of pins on your microcontroller, however, it can be quite confusing as it's not as straightforward as directly wiring each input to a pin.
 
-The benefit of matrix wiring is that you can have a large number of inputs with a low number of pins on your microcontroller being used.
+You can create a matrix by placing your inputs in a grid - the size of this grid depends on how many inputs you need and is made up of columns and rows. You connect each of these to your microcontroller, depending on the code, it will scan this all the time, either from row to column, or column to row.
 
-Whilst this is a really handy method, it can be quite confusing as it's not as straightforward as directly wiring each input to a pin. It can be made a lot easier to do by [creating a Breakout Board PCB](Breakout-Board).
+Something to note with this method is that you should use diodes on either the row or column (this depends on your code, SimHub reads row to column, so it should be on the row side of your button), this is to prevent what's called ghosting that's caused by the microcontroller being unable to tell precisely which row and column is being pressed 
+
+This is an example of a button matrix, 
+
+The easiest way to create the code for an Arduino is by using [SimHub](https://github.com/SHWotever/SimHub/wiki/Arduino---Button-matrix).
+
+Matrix wiring can be made a lot easier to do by creating a [Breakout Board PCB](Breakout-Board).
