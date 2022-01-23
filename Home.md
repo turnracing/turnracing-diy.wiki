@@ -46,6 +46,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Push Buttons](Push-Buttons)
 * [Rotaries](Rotaries)
 * [Tactile Buttons](Tactile-Buttons)
+* [Toggle Switches](Toggile-Switches)
 * [USB Hubs](USB-Hubs)
 * [USB Cables](USB-Cables)
 * [Wheels](Wheels)
