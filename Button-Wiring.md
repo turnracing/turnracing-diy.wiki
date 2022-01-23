@@ -8,7 +8,7 @@ You create a matrix by placing your inputs in a grid - the size of this grid dep
 
 Something you should note with this method is to use diodes on either the row or column - this depends on your code. This is to prevent what's called ghosting where you will see ghost inputs caused by the microcontroller being unable to tell precisely which inputs on the rows and columns are being pressed if you're holding down more than one key at a time. For this reason, we recommend you to directly connect your shifter inputs to their own pins.
 
-Sparkfun explains how this very well so it's worth having a read to get a better understanding.
+Sparkfun explains how this very well so it's worth having a read to get a better understanding - read from section "A Classic Example".
 https://learn.sparkfun.com/tutorials/button-pad-hookup-guide/all
 
 
