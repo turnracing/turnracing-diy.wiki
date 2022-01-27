@@ -35,7 +35,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 ### Troubleshooting Tips
 * [USB Issues](USB-Issues)
 
-*** Frequently Asked Questions
+### Frequently Asked Questions
 * [Pokornyi FAQ](Pokornyi-FAQ)
 
 ***
