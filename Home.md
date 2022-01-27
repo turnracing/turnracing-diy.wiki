@@ -35,6 +35,9 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 ### Troubleshooting Tips
 * [USB Issues](USB-Issues)
 
+*** Frequently Asked Questions
+* [Pokornyi FAQ](Pokornyi-FAQ)
+
 ***
 ### Recommended Part Database
 * [Aviation Connectors](Aviation-Connectors)
