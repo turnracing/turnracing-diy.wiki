@@ -14,6 +14,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Wheel Sizes](Wheel-Sizes)
 * [Wheel Plate Materials](Wheel-Plate-Materials)
 * [Grips and Grip Materials](Grips-and-Materials)
+* [Fabrication Services](Fabrication-Services)
 
 ***
 ### Part Ordering Tips
@@ -40,7 +41,6 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Button Plates](Button-Plates)
 * [Controller Boards](Controller-Boards)
 * [Displays](Displays)
-* [Fabrication Services](Fabrication-Services)
 * [Joysticks](Joysticks)
 * [LEDs](LEDs)
 * [Push Buttons](Push-Buttons)
