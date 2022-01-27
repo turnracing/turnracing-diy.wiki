@@ -36,7 +36,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [USB Issues](USB-Issues)
 
 ### Frequently Asked Questions
-* [Pokornyi FAQ](Pokornyi-FAQ)
+* [Pokornyi Engineering FAQ](Pokornyi-FAQ)
 
 ***
 ### Recommended Part Database
