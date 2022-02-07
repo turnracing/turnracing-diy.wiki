@@ -2,7 +2,7 @@ There are many places where you can get things fabricated for you, this is espec
 
 For this reason, we recommend that you use a service from below that can provide good quality CNC'd Carbon Fiber (or other material) parts or plates for prices you would not believe when compared to some other offerings.
 
-### Fabricator List
+### CNC Fabricator List
 Company | Location | Service Offered | Contact Email | Link
 --- | --- | --- | --- | ---
 SZGDC Tech | China | CNC Carbon Fiber, CNC Alloy, UV Printed Acrylic | michelle@szgdctech.com  | https://www.aliexpress.com/item/4001125003413.html
@@ -10,3 +10,13 @@ Sunlike | China | CNC Carbon Fiber | info@sunlikeec.com  | https://www.aliexpres
 JinJiuy | China | CNC Carbon Fiber | daisy@jinjiuyi.net | https://www.jinjiuyi.net
 JTRMachine | China | CNC Alloy | sales@jtrmachine.com | https://www.jtrmachine.com
 SendCutSend | USA | Laser Cut Aluminum/Steel, CNC Carbon Fiber | support@sendcutsend.com | https://sendcutsend.com
+
+### PCB Manufacturing List 
+Company | Location | Service Offered | Link
+--- | --- | --- | ---
+JLCPCB | China | PCB and SMT | https://jlcpcb.com/
+
+### 3D Printing List
+Company | Location | Service Offered | Link
+--- | --- | --- | ---
+JLCPCB | China | MJF and Resin 3D Printing | https://jlcpcb.com/
