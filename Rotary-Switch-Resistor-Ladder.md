@@ -28,7 +28,7 @@ To use this with other microcontrollers you will need to create your own code - 
 
 What you need to do is work out what the value range will be for each rotary position. To work this out you need to...
 
-(current value)/1024*(number of positions)
+(current value)/(analog resolution)*(number of positions)
 
 Remember that you need one less resistor to the number of positions, ie.
 
