@@ -1,10 +1,10 @@
-These are commonly used with Rotary Switches in order to connect its many pins to a single analog input on your microcontroller.
+These are commonly used with Rotary Switches in order to connect its many pins to a single analogue input on your microcontroller.
 
 They function by connecting identical resistors in series with each input connected in between, below is an example of how this should look for a 12 position rotary switch in a schematic, PCB and the code.
 
 ![schematic_resistorladder](https://user-images.githubusercontent.com/12876844/164754406-a1c4cec7-129c-48e9-a24f-e462db984494.png)
 
-*Note that the example uses a 12 position single pole rotary switch and therefore requires 11 resistors. 
+*Note that the example uses a 12 position single pole rotary switch and therefore requires 11 resistors. It's recommended to use 1K Ohm resistors as they are 
 
 Pin 1 of the rotary switch connects before the first resistor, leaving pin 12 to connect after the 11th resistor.
 
@@ -14,7 +14,7 @@ Below is an example of a resistor ladder PCB,
 
 ![pcb_resistorladder](https://user-images.githubusercontent.com/12876844/164754438-1731ce8c-ff65-4660-a0e8-b1e40c3156d0.png)
 
-These are then broken out to a header or connector, this creates a varying voltage reading that is readable through the common pin that is connected to a single analog input on your microcontroller.
+These are then broken out to a header or connector, this creates a varying voltage reading that is readable through the common pin that is connected to a single analogue input on your microcontroller.
 
 You will then need to convert this reading in your code to be read as 12 inputs (in this example).
 
