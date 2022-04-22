@@ -4,7 +4,7 @@ They function by connecting identical resistors in series with each input connec
 
 ![schematic_resistorladder](https://user-images.githubusercontent.com/12876844/164754406-a1c4cec7-129c-48e9-a24f-e462db984494.png)
 
-*Note that the example uses a 12 position single pole rotary switch and therefore requires 11 resistors. It's recommended to use 1K Ohm resistors as they are 
+*Note that the example uses a 12 position single pole rotary switch and therefore requires 11 resistors. It's recommended to use 1K Ohm resistors as they keep the voltage readings easy to work out.
 
 Pin 1 of the rotary switch connects before the first resistor, leaving pin 12 to connect after the 11th resistor.
 
