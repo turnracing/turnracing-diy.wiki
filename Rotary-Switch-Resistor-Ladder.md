@@ -24,4 +24,14 @@ See [FreeJoy](https://github.com/FreeJoy-Team/FreeJoy)
 
 See [Axis to Buttons](https://github.com/FreeJoy-Team/FreeJoyWiki/blob/master/eng/Axis-to-buttons-function.md)
 
-To use this with other microcontrollers you will need to create your own code. This will be covered in the future.
+To use this with other microcontrollers you will need to create your own code - this will be covered in detail in the future.
+
+What you need to do is work out what the value range will be for each rotary position. To work this out you need to...
+
+(current value)/1024*(number of positions)
+
+Remember that you need one less resistor to the number of positions, ie.
+
+12 positions, 11 resistors
+11 positions, 10 resistors
+10 positions, 9 resistors...
