@@ -1,10 +1,16 @@
 Here are some best practices when it comes to designing your PCB!
 
+**Recommended Trace Widths**
+* Voltage 0.508mm/20 mil (for 5V / 1A or less - calculate for anything higher)
+* Signal 0.254mm/8 mil
+* Ground 0.254mm/8 mil
+
 **Basic PCB Design**
+* Set your design rule as per your PCB manufacturers capabilities
 * Check the datasheet of the part you're using to see if there is any recommended circuits
 * Don't use 90 degree angles on your traces
 * Cross over traces of other nets at 90 degrees
-* Keep traces of other nets away from each other as per your design rule (check your PCB manufacturers capabilities)
+* Keep traces away from other traces or pads as per your design rule - check your PCB manufacturers capabilities
 * Make use of a Ground plane on your bottom layer
 
 **Advanced PCB Design**
