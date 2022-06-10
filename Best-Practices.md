@@ -5,6 +5,7 @@ Here are some best practices when it comes to designing your PCB!
 * Pad = Exposed copper, often rectangles, that the component is soldered onto.
 * Via = A connection point between two or more layers
 * Net = Collection of the traces or pads that are linked together, ie. a GND net would define a trace or pad that is connected to ground.
+* Plane = A copper pour that can be connected to a Net.
 * Design Rule = A list of minimum values that your PCB must adhere to in order to pass a check and be successfully manufactured.
 
 **Recommended Trace Widths**
