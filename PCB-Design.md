@@ -1,6 +1,6 @@
 ### PCB Design
-* [Best Practices](Best-Practices)
-* [Application Recommendations](Application-Recommendations)
+* [Best Practices](PCB-Design-Best-Practices)
+* [Application Recommendations](PCB-Application-Recommendations)
 
 ### Examples
 * [Breakout Board](Breakout-Board)
