@@ -13,7 +13,7 @@ Here are some best practices when it comes to designing your PCB!
 * Ground 0.254mm/8 mil
 
 **Basic PCB Design**
-* Set your design rule as per your PCB manufacturers capabilities (JLCPCB = https://jlcpcb.com/capabilities/Capabilities)
+* Set your design rule as per your PCB manufacturers capabilities (JLCPCB = https://jlcpcb.com/capabilities/Capabilities, EasyEDA should be set to match this by default)
 * Check the datasheet of the part you're using to see if there is any recommended circuits
 * Don't use 90 degree angles on your traces
 * Cross over traces of other nets at 90 degrees
