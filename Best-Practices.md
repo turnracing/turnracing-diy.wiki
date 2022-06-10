@@ -1,5 +1,10 @@
 Here are some best practices when it comes to designing your PCB!
 
+**Terminology**
+Traces = Copper lines on the PCB that are the equivalent of wires.
+Pads = Exposed copper, often rectangles, that the component is soldered onto.
+Nets = Collection of the traces or pads that are linked together, ie. a GND net would define a trace or pad that is connected to ground.
+
 **Recommended Trace Widths**
 * Voltage 0.508mm/20 mil (for 5V / 1A or less - calculate for anything higher)
 * Signal 0.254mm/8 mil
@@ -14,5 +19,6 @@ Here are some best practices when it comes to designing your PCB!
 * Make use of a Ground plane on your bottom layer
 
 **Advanced PCB Design**
-* Use differential pair routing for USB data traces as per the spec of your PCB
+* Use Net ports, NetFlag VCC and NetFlag GND in your schematics
+* Use differential pair routing for USB data traces as per the spec of USB and your PCB
 * Make use of a Ground plane on your top and bottom layer and via stitch together
