@@ -4,6 +4,7 @@ See the following guide on the complete process from start to finish
 
 [Molded Grip Guide by Zebbeba](https://docs.google.com/document/d/1vV7jRAVwR1evtPnTu0fTfdmM2aUsuoUPU-df7nERoBg/edit?usp=sharing)
 
+![DIY Molded Grips Guide Image](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/DIY%20Molded%20Grips%20Guide%20Image.png)
 
 ### Other methods and tips
 
