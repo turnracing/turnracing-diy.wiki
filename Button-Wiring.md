@@ -1,6 +1,6 @@
 ### Direct Wiring
 
-The easiest method with DIY is directly wiring your inputs, this has the advantage of cleaner physical wiring resulting in fewer headaches, but the disadvantage of limiting the number of inputs that you can have without accompanying components such as a Shift Register.
+The easiest method with DIY is directly wiring your inputs, this has the advantage of cleaner physical wiring resulting in fewer headaches and no birds nest of wiring, but the disadvantage of limiting the number of inputs that you can have without accompanying components such as a Shift Register.
 
 You directly wire your inputs by connecting one pin to a GPIO pin on your microcontroller and the other pin to Ground or VCC (Ground is recommended). Once you have completed this for all inputs, you can set the code to read these pins and translate them into a button press. 
 
