@@ -1,5 +1,13 @@
 ### Direct Wiring
 
+The easiest method with DIY is directly wiring your inputs, this has the advantage of cleaner wiring but the disadvantage of limiting the amount of inputs that you can have without accompanying components such as a Shift Register.
+
+You directly wire your inputs by connecting one pin to a GPIO pin on your microcontroller and the other pin to Ground or VCC (Ground is recommended). Once you have completed this for all inputs you can then set the code to read these pins and then translate them into a button press. 
+
+The other benefit of this method over Matrix Wiring is that you do not need diodes to prevent ghost inputs as they simply cannot happen with direct wiring.
+
+This method would be the best way to create your DIY wheels or button boxes that have a small number of inputs. If you need to build something that exceeds Direct Wiring it would be advised to create a custom PCB with a matrix. See below for more information on this.
+
 ### Matrix Wiring
 
 A common method with DIY is making a matrix of inputs, similar to how most Keyboards work. The benefit of matrix wiring is that you can have a large number of inputs from using a low number of pins on your microcontroller, however, it can be quite confusing as it's not as straightforward as directly wiring each input to a pin.
