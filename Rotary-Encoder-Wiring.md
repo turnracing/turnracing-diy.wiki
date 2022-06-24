@@ -6,11 +6,11 @@ To wire these up directly to a microcontroller is pretty straightforward, they h
 
 ![EC11 Pinout](https://www.robotics.org.za/image/cache/catalog/generic/EC11-VER-20/EC11-VER-20-009-500x500.jpg)
 
-**A = CLK**
-**C = GND**
-**B = DT**
-**D = SW**
-**E = GND**
+* **A = CLK**
+* **C = GND**
+* **B = DT**
+* **D = SW**
+* **E = GND**
 
 ![SimHub Rotary Encoder Wiring](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/SimHub%20Rotary%20Encoder%20Wiring.png)
 
