@@ -9,7 +9,7 @@ Here are some best practices when it comes to designing your PCB!
 * Design Rule = A list of minimum values that your PCB must adhere to in order to pass a check and be successfully manufactured.
 
 **Recommended Trace Widths**
-* Voltage 0.508mm/20 mil (for 5V / 1A or less - calculate for anything higher)
+* Voltage 0.508mm/20 mil (for 5V / 500mA or less - calculate for anything higher)
 * Signal 0.254mm/8 mil
 * Ground 0.254mm/8 mil
 
