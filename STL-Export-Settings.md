@@ -4,7 +4,7 @@ To export your bodies from Fusion 360 for 3D Printing, you should consider the o
 ![Example of a low resolution export](https://media.discordapp.net/attachments/890602860948115466/997460328965210163/unknown.png?width=1290&height=698)
 
 ### High Resolution Example
-[Example of a high resolution export](https://media.discordapp.net/attachments/890602860948115466/997460534096056370/unknown.png?width=1290&height=698)
+![Example of a high resolution export](https://media.discordapp.net/attachments/890602860948115466/997460534096056370/unknown.png?width=1290&height=698)
 
 ### Recommended Export Settings
 
