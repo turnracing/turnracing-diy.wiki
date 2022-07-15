@@ -1,4 +1,4 @@
-To export your bodies from Fusion 360 for 3D Printing, simply find the body you want to export, right-click it and select "Save As Mesh".
+To export your bodies from Fusion 360 for 3D Printing, simply find the body you want to export, right-click it and select "**Save As Mesh**".
 
 ![Save As Mesh](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/Fusion%20Save%20As%20Mesh.png)
 
