@@ -1,0 +1,1 @@
+Information sourced from - https://www.fusion3design.com/exporting-stl-files-for-best-3d-print-quality/
