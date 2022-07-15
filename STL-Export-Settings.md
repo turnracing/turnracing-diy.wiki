@@ -2,7 +2,11 @@ To export your bodies from Fusion 360 for 3D Printing, simply find the body you 
 
 ![Save As Mesh](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/Fusion%20Save%20As%20Mesh.png)
 
-You should consider the output resolution that you use. For general purposes, you can simply use the built-in "High" option. However, if you want the best possible print, especially if you're using a printing service with high-resolution printers then it's recommended that you use the following settings. This information was sourced from - https://www.fusion3design.com/exporting-stl-files-for-best-3d-print-quality
+You should consider the output resolution that you use. For general purposes, you can simply use the built-in "High" option.
+
+However, if you want the best possible print quality, especially if you're using a printing service such as JLCPCB with high-resolution printers then it's recommended that you use the following settings. _**Do not upload STEP files for 3D printing as often they will be converted in a low resolution, as shown below.**_
+
+This information was sourced from - https://www.fusion3design.com/exporting-stl-files-for-best-3d-print-quality
 
 ### Recommended Export Settings
 
