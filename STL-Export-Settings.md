@@ -6,7 +6,7 @@ You should consider the output resolution that you use. For general purposes, yo
 
 However, if you want the best possible print quality, especially if you're using a printing service such as JLCPCB with high-resolution printers then it's recommended that you use the following settings. 
 
-## **Do not upload STEP files for 3D printing as often they will be converted in a low resolution, as shown below.**
+### **Do not upload STEP files for 3D printing as often they will be converted in a low resolution, as shown below.**
 
 This information was sourced from - https://www.fusion3design.com/exporting-stl-files-for-best-3d-print-quality
 
