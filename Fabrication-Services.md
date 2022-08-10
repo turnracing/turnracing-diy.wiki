@@ -10,6 +10,8 @@ Sunlike | China | CNC Carbon Fiber | info@sunlikeec.com  | https://www.aliexpres
 JinJiuy | China | CNC Carbon Fiber | daisy@jinjiuyi.net | https://www.jinjiuyi.net
 JTRMachine | China | CNC Alloy | sales@jtrmachine.com | https://www.jtrmachine.com
 SendCutSend | USA | Laser Cut Aluminum/Steel, CNC Carbon Fiber | support@sendcutsend.com | https://sendcutsend.com
+Ahltec.de | Germany | CNC Carbon Fiber and Acrylic | info@ahltec.de | https://www.ahltec.de/shop/de/
+The French Sim Racer | France | CNC Carbon Fiber | contact@thefrenchsimracer.com | https://www.thefrenchsimracer.com/
 
 ### PCB Manufacturing List 
 Company | Location | Service Offered | Link
