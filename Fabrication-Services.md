@@ -13,6 +13,7 @@ WeNext | China | CNC/3D Printed Alloy and 3D Printed Resin/MJF | Website Instant
 SendCutSend | USA | Laser Cut Aluminum/Steel, CNC Carbon Fiber | support@sendcutsend.com | https://sendcutsend.com
 Ahltec.de | Germany | CNC Carbon Fiber and Acrylic | info@ahltec.de | https://www.ahltec.de/shop/de/
 The French Sim Racer | France | CNC Carbon Fiber | contact@thefrenchsimracer.com | https://www.thefrenchsimracer.com/
+CraftCloud | N/A | 3D Printed Plastic and Metal | Website Quote | https://craftcloud3d.com
 
 
 ### PCB Manufacturing List 
