@@ -9,7 +9,7 @@ SZGDC Tech | China | CNC Carbon Fiber, CNC Alloy, UV Printed Acrylic | michelle@
 Sunlike | China | CNC Carbon Fiber | info@sunlikeec.com  | https://www.aliexpress.com/item/4000389892453.html
 JinJiuy | China | CNC Carbon Fiber | daisy@jinjiuyi.net | https://www.jinjiuyi.net
 JTRMachine | China | CNC Alloy | sales@jtrmachine.com | https://www.jtrmachine.com
-WeNext | China | CNC Alloy | Website Instant Quote | https://www.wenext.com/
+WeNext | China | CNC/3D Printed Alloy and 3D Printed Resin/MJF | Website Instant Quote | https://www.wenext.com/
 SendCutSend | USA | Laser Cut Aluminum/Steel, CNC Carbon Fiber | support@sendcutsend.com | https://sendcutsend.com
 Ahltec.de | Germany | CNC Carbon Fiber and Acrylic | info@ahltec.de | https://www.ahltec.de/shop/de/
 The French Sim Racer | France | CNC Carbon Fiber | contact@thefrenchsimracer.com | https://www.thefrenchsimracer.com/
