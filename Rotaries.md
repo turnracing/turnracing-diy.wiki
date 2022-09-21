@@ -1,4 +1,4 @@
-It's important to understand the difference between a rotary encoder and a rotary switch. A rotary encoder can be connected to a controller via 3 pins (an additional 2 pins if it has a button function) and are incremental steps. A rotary switch has multiple pins and is typically connected with a resistor ladder PCB or by other means, these have defined positions.
+It's important to understand the difference between a rotary encoder and a rotary switch. A rotary encoder can be connected to a controller via 3 pins (an additional 2 pins if it has a button function) and have incremental steps, a and b for example. A rotary switch has multiple pins and is typically connected with a resistor ladder PCB or by other means, these have defined positions, 1-12 for example.
 
 Here are some rotary encoder recommendations,
 
