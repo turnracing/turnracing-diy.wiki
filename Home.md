@@ -52,6 +52,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [LEDs](LEDs)
 * [Push Buttons](Push-Buttons)
 * [Rotaries](Rotaries)
+* [Rotary Knobs](Rotary-Knobs)
 * [Tactile Buttons](Tactile-Buttons)
 * [Toggle Switches](Toggile-Switches)
 * [USB Hubs](USB-Hubs)
