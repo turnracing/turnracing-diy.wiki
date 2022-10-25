@@ -11,7 +11,7 @@ Here are some best practices when it comes to designing your PCB!
 **Recommended Trace Widths**
 * Voltage 0.508mm/20 mil (for 5V / 500mA or less - calculate for anything higher)
 * Signal 0.254mm/8 mil
-* Ground 0.254mm/8 mil
+* Ground 0.254mm/8 mil (0.508mm/20 mil for 5V / 500mA or less - calculate for anything higher)
 
 **Basic PCB Design**
 * Set your design rule as per your PCB manufacturers capabilities (JLCPCB = https://jlcpcb.com/capabilities/Capabilities, EasyEDA should be set to match this by default)
