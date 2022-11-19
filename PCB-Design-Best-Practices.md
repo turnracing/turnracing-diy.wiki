@@ -19,11 +19,12 @@ Here are some best practices when it comes to designing your PCB!
 * Avoid 90 degree angles on your traces
 * Cross over traces of other nets at 90 degrees
 * Keep traces away from other traces or pads as per your design rule - check your PCB manufacturers capabilities
-* Make use of a Ground plane on your bottom layer
+* Make use of a Ground plane on your bottom layer, and place signal traces on the top layer
 
 **Advanced PCB Design**
 * Use Net ports, NetFlag VCC and NetFlag GND in your schematics
 * Use differential pair routing for USB data traces as per the spec of USB and your PCB
-* Make use of a Ground plane on your top and bottom layer and automatically via stitch them together, manually place via's close to signal traces and anywhere the plane comes to a point/end (if the automatic placement has not covered the board well enough). 
+* Make use of a Ground plane on your top and bottom layer and automatically via stitch them together, manually place via's close to signal traces and anywhere the plane comes to a point/end (if the automatic placement has not covered the board well enough).
+* Keep signal traces on the top layer where possible, use short via traces on the bottom layer.
 
 ![Via stitch example](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/via_stich_2.png)
