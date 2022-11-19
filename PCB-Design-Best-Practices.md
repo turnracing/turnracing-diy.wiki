@@ -25,3 +25,5 @@ Here are some best practices when it comes to designing your PCB!
 * Use Net ports, NetFlag VCC and NetFlag GND in your schematics
 * Use differential pair routing for USB data traces as per the spec of USB and your PCB
 * Make use of a Ground plane on your top and bottom layer and automatically via stitch them together, manually place via's close to signal traces and anywhere the plane comes to a point/end (if the automatic placement has not covered the board well enough). 
+
+![Via stitch example](https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/via_stich_2.png)
