@@ -26,3 +26,10 @@ Company | Location | Service Offered | Link
 --- | --- | --- | ---
 JLCPCB | China | MJF and Resin 3D Printing | https://jlcpcb.com/
 WeNext | China | MJF and Resin 3D Printing | https://www.wenext.com/
+
+### Stickers List
+Company | Location | Service Offered | Email/Link
+--- | --- | --- | ---
+Signs 2000 | United Kingdom | Vinyl Die Cut, Printed and Clear Stickers | sales@signs2k.co.uk
+SimStickers| United Kingdom | Printed and Clear Stickers | https://simstickers.co.uk
+
