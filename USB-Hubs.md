@@ -10,3 +10,4 @@ Yoctopuse | Micro-USB-Hub | 4 | https://www.yoctopuce.com/EN/products/extensions
 tinkerBOY | 4-Port USB Hub | 4 | https://www.tindie.com/products/tinkerboy/tinkerboy-4-port-usb-hub-breakout-board/ | N/A
 Muxtronics | 4-Port NanoHub | 4 | https://www.tindie.com/products/mux/4-port-nanohub-tiny-usb-hub-for-hacking-projects/ | N/A
 Muxtronics | Microhub | 2 | https://www.tindie.com/products/mux/microhub-the-smallest-usb-hub-with-connectors/ | N/A
+AliExpress | USB2.0 Expansion Module | 4 | https://www.aliexpress.com/item/1005001406521390.html | N/A
