@@ -21,6 +21,7 @@ _Disclaimer: All of the information provided in this wiki was designed to help y
 * [Datasheets](Datasheets)
 * [Carbon Weave Orientation Diagrams](Carbon-Weave-Orientation-Diagrams)
 * [Step Files and Drawings](Step-Files-and-Drawings)
+* [CNC Aluminum Finishes](CNC-Aluminum-Finishes)
 
 ### Designing Tips
 * [CAD Modelling](CAD-Modelling)
