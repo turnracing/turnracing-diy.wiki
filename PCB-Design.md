@@ -4,4 +4,4 @@
 
 ### Examples
 * [Breakout Board](Breakout-Board)
-
+* [Rotary Switch Resistor Ladder](Rotary-Switch-Resistor-Ladder)
