@@ -10,6 +10,9 @@ Manufacturer | Part Number | Detents | Detent Strength | Switch Operating Force 
 Bourns | PEC11H-4015F-S0016 | 16 | 210 gf-cm | 610 gf | 15mm | 6.35mm | Flat | https://octopart.com/pec11h-4015f-s0016-bourns-109404204?r=sp | https://www.bourns.com/docs/product-datasheets/pec11h.pdf
 Elma | E33-VT0G0-M01T | 16 | 450 gf-cm | 610 gf | 15.5mm | 6.35mm | Flat | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
 Elma | E33-VT630-M03T | 16 | 250 gf-cm | 610 gf | 7mm | 6.35mm | Flat | https://octopart.com/e33-vt630-m03t-elma+electronic-24207840?r=sp | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
+Elma | E33-VTOG0-M03T | 16 | 0 gf-cm | 0 gf | 0mm | 0mm | Flat | https://www.elma.com/-/media/products/products-files/e33_datasheet_e.pdf
+Elma | E18-VA0-1D0-M03T | 16 | 0 gf-cm | 0 gf | 0mm | 0mm | Flat | 0
+Elma | E18-VA0-1D0-M72T | 16 | 0 gf-cm | 0 gf | 0mm | 0mm | Flat | 0
 
 ### Rotary Encoder List Archive (no longer recommended)
 Manufacturer | Part Number | Detents | Detent Strength | Switch Operating Force | Shaft Length | Shaft Diameter | Shaft Type | Link | Datasheet
