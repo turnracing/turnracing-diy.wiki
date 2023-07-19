@@ -2,7 +2,7 @@ It's important to understand the difference between a rotary encoder and a rotar
 
 Here are some rotary encoder recommendations, check out this comparison video by one of our Discord members!
 
-https://github.com/turnracing/turnracing-diy/blob/main/Wiki%20Images/Rotary%20Encoder%20Comparison.mp4
+https://github.com/turnracing/turnracing-diy/assets/12876844/2447e01f-a478-4630-ab2b-035038d9cac7
 
 ### Rotary Encoder List
 Manufacturer | Part Number | Detents | Detent Strength | Switch Operating Force | Shaft Length | Shaft Diameter | Shaft Type | Link | Datasheet
