@@ -1,1 +1,1 @@
-https://www.youtube.com/watch?v=qx_qqVmjCc0
+[![CNC Guidelines](http://img.youtube.com/vi/qx_qqVmjCc0/0.jpg)](http://www.youtube.com/watch?v=qx_qqVmjCc0 "Video Title")
