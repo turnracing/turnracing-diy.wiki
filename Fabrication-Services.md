@@ -8,6 +8,7 @@ Company | Location | Service Offered | Contact Email | Link
 SZGDC Tech | China | CNC Carbon Fiber, CNC Alloy, UV Printed Acrylic | michelle@szgdctech.com  | https://www.aliexpress.com/item/4001125003413.html
 Sunlike | China | CNC Carbon Fiber | info@sunlikeec.com  | https://www.aliexpress.com/item/4000389892453.html
 JinJiuy | China | CNC Carbon Fiber | daisy@jinjiuyi.net | https://www.jinjiuyi.net
+JLCPCB | China | CNC Alloy and 3D Printing | | https://jlcpcb.com/
 JTRMachine | China | CNC Alloy | sales@jtrmachine.com | https://www.jtrmachine.com
 WeNext | China | CNC/3D Printed Alloy and 3D Printed Resin/MJF | Website Instant Quote | https://www.wenext.com/
 SendCutSend | USA | Laser Cut Aluminum/Steel, CNC Carbon Fiber | support@sendcutsend.com | https://sendcutsend.com
